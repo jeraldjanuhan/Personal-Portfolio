@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Designer Portfolio | Photoshop Specialist</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">Jerald Januhan<span>.</span></div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header/Hero Section -->
+    <header id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">Creative Graphic Designer</h1>
+            <p class="hero-subtitle">Transforming ideas into stunning visual experiences with Adobe Photoshop</p>
+            <a href="#projects" class="cta-button">View My Work</a>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <img src="jerald.jpeg" class="p1">
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Hello, I'm Jerald</h3>
+                    <p>I'm start creating compelling visual content using Adobe Photoshop. My passion lies in transforming concepts into stunning designs that captivate audiences and deliver results.</p>
+                    <p>I excel in photo manipulation, digital illustration, and branding. Every project is an opportunity to push creative boundaries and deliver excellence.</p>
+                    <div class="skills">
+                        <div class="skill-item">
+                            <h4>Photo Manipulation</h4>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="70"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <h4>Digital Illustration</h4>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <h4>Branding Design</h4>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="branding">Branding</button>
+                <button class="filter-btn" data-filter="manipulation">Photo Manipulation</button>
+                <button class="filter-btn" data-filter="illustration">Illustration</button>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card" data-category="branding">
+                    <div class="project-image">
+                        <div class="image-placeholder project-img">
+                            <img src="januhan.png" class="p2">
+                        </div>
+                        <div class="project-overlay">
+                          
+                            <h3>Brand Identity Design</h3>
+                            <p>Complete branding package for tech startup</p>
+                            <button class="view-project">View Details</button>
+                            
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card" data-category="manipulation">
+                    <div class="project-image">
+                        <div class="image-placeholder project-img">
+                           <img src="moon.jpg" class="p3">
+                        </div>
+                        <div class="project-overlay">
+                            <h3>Surreal Composition</h3>
+                            <p>Fantasy photo manipulation artwork</p>
+                            <button class="view-project">View Details</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card" data-category="illustration">
+                    <div class="project-image">
+                        <div class="image-placeholder project-img">
+                             <img src="design.png" class="p4">
+                        </div>
+                        <div class="project-overlay">
+                            <h3>Graphic Design</h3>
+                            <p>Digital design illustration</p>
+                            <button class="view-project">View Details</button>
+                        </div>
+                    </div>
+                </article>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Work Together</h3>
+                    <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="icon">📧</span>
+                            <div>
+                                <h4>Email</h4>
+                                <p>santoyasjerald@.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">📱</span>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+63 910-914-5537</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">📍</span>
+                            <div>
+                                <h4>Location</h4>
+                                <p> Bohol, Philippines</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                        <span class="error-message"></span>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                    <div class="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Creative Designer Portfolio. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">FB</a>
+                    <a href="#" aria-label="Telegram">TG</a>
+                    <a href="#" aria-label="Instagram">IG</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3 id="modal-title"></h3>
+            <div id="modal-description"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
